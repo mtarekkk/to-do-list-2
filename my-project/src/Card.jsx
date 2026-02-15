@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function Card({todo,handleCheck,handleDelete}) {
+export default function Card({todo,handleCheck,handleDelete,handleEdit}) {
     function handleCheckClick(){
         handleCheck(todo.id);
     }
@@ -22,10 +22,12 @@ export default function Card({todo,handleCheck,handleDelete}) {
   🗑
 </button>
 
+<button onClick={() => handleEdit(todo)}
+  className="w-9 h-9 bg-white text-blue-600 rounded-full flex items-center justify-center hover:bg-blue-100 transition"
+>
+  ✏️
+</button>
 
-        <button className="w-9 h-9 bg-white text-blue-600 rounded-full flex items-center justify-center hover:bg-blue-100 transition">
-          ✏️
-        </button>
 
         <button
   className={`w-9 h-9 rounded-full flex items-center justify-center transition
